@@ -1,0 +1,576 @@
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:50.775, 51906578165203, datacollector.dll, Version: 17.4.0-release-20221019-01
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:50.817, 51906578582088, datacollector.dll, DataCollectorMain.Run: Starting data collector run with args: --port,52238,--parentprocessid,35992,--diag,C:\Users\Artem Loginov\Desktop\lab_oop\ConsoleApp9\TestProject1\bin\Debug\net7.0\fine-code-coverage\coverage-tool-output\diagnostics.datacollector.25-10-31_20-24-49_71970_1.log,--tracelevel,4
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:50.818, 51906578589757, datacollector.dll, DataCollector: Monitoring parent process with id: '35992'
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:50.851, 51906578925726, datacollector.dll, Trying to connect to server on socket : 127.0.0.1:52238 
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:50.877, 51906579183710, datacollector.dll, SocketCommunicationManager : SetupClientAsync : Attempting to connect to the server.
+TpTrace Information: 0 : 18028, 6, 2025/10/31, 20:24:51.006, 51906580467532, datacollector.dll, Connected to the server successfully 
+TpTrace Information: 0 : 18028, 6, 2025/10/31, 20:24:51.006, 51906580472751, datacollector.dll, Using the buffer size of 16384 bytes
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.543, 51906585838698, datacollector.dll, DataCollector: Start Request Processing.
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.543, 51906585845551, datacollector.dll, SocketCommunicationManager.WaitForServerConnection took: 0 ms, with 90000 ms timeout, and finished with True.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.545, 51906585856143, datacollector.dll, DataCollectionRequestHandler.ProcessRequests: Datacollector received message: (DataCollection.BeforeTestRunStart) -> {"MessageType":"DataCollection.BeforeTestRunStart","Payload":{"SettingsXml":"<RunSettings><RunConfiguration><ResultsDirectory>C:\\Users\\Artem Loginov\\Desktop\\lab_oop\\ConsoleApp9\\TestProject1\\bin\\Debug\\net7.0\\fine-code-coverage\\coverage-tool-output</ResultsDirectory><TargetPlatform>X86</TargetPlatform><TargetFrameworkVersion>.NETCoreApp,Version=v7.0</TargetFrameworkVersion><DesignMode>False</DesignMode><CollectSourceInformation>False</CollectSourceInformation><TestAdaptersPaths>C:\\Program Files (x86)\\dotnet\\sdk\\7.0.100\\Extensions</TestAdaptersPaths></RunConfiguration><LoggerRunSettings><Loggers><Logger friendlyName=\"blame\" enabled=\"True\" /><Logger friendlyName=\"Console\" uri=\"logger://microsoft/TestPlatform/ConsoleLogger/v1\" assemblyQualifiedName=\"Microsoft.VisualStudio.TestPlatform.CommandLine.Internal.ConsoleLogger, vstest.console, Version=15.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a\" codeBase=\"C:\\Program Files (x86)\\dotnet\\sdk\\7.0.100\\vstest.console.dll\" enabled=\"True\" /></Loggers></LoggerRunSettings><DataCollectionRunSettings><DataCollectors><DataCollector friendlyName=\"blame\" enabled=\"True\"><Configuration><ResultsDirectory>C:\\Users\\Artem Loginov\\Desktop\\lab_oop\\ConsoleApp9\\TestProject1\\bin\\Debug\\net7.0\\fine-code-coverage\\coverage-tool-output</ResultsDirectory></Configuration></DataCollector></DataCollectors></DataCollectionRunSettings></RunSettings>","Sources":["C:\\Users\\Artem Loginov\\Desktop\\lab_oop\\ConsoleApp9\\TestProject1\\bin\\Debug\\net7.0\\fine-code-coverage\\build-output\\TestProject1.dll"],"IsTelemetryOptedIn":false}}
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.753, 51906587943278, datacollector.dll, TestPluginCache: Update extensions started. Skip filter = False
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.759, 51906588003323, datacollector.dll, TestPluginCache: Using directories for assembly resolution 'C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions'.
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.760, 51906588007052, datacollector.dll, TestPluginCache: Updated the available extensions to 'C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll,C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll'.
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.787, 51906588285442, datacollector.dll, TestPluginCache.DiscoverTestExtensions: finding test extensions in assemblies ends with: Collector.dll TPluginInfo: Microsoft.VisualStudio.TestPlatform.Common.DataCollector.DataCollectorConfig TExtension: Microsoft.VisualStudio.TestPlatform.ObjectModel.DataCollection.DataCollector
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.788, 51906588292406, datacollector.dll, TestPluginCache.GetExtensionPaths: Filtered extension paths: C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll
+C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.788, 51906588294872, datacollector.dll, TestPluginCache.GetExtensionPaths: Added default extension paths: 
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.789, 51906588296628, datacollector.dll, TestPluginCache.GetExtensionPaths: Added unfilterableExtensionPaths: 
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.791, 51906588318382, datacollector.dll, AssemblyResolver.ctor: Creating AssemblyResolver with searchDirectories C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions,C:\Program Files (x86)\dotnet\sdk\7.0.100
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.793, 51906588339887, datacollector.dll, TestPluginCache.DiscoverTestExtensions: Discovering the extensions using extension path.
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.797, 51906588377854, datacollector.dll, TestPluginCache.GetExtensionPaths: Filtered extension paths: C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll
+C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.798, 51906588392931, datacollector.dll, TestPluginCache.GetExtensionPaths: Added default extension paths: 
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.798, 51906588395334, datacollector.dll, TestPluginCache.GetExtensionPaths: Added unfilterableExtensionPaths: 
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.799, 51906588398214, datacollector.dll, TestPluginCache.DiscoverTestExtensions: Discovering the extensions using allExtensionPaths: C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll
+C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.799, 51906588401537, datacollector.dll, AssemblyResolver.AddSearchDirectories: Adding more searchDirectories C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions,C:\Program Files (x86)\dotnet\sdk\7.0.100
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.799, 51906588403948, datacollector.dll, AssemblyResolver.AddSearchDirectories: Adding more searchDirectories C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions,C:\Program Files (x86)\dotnet\sdk\7.0.100
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.801, 51906588417666, datacollector.dll, AssemblyResolver.OnResolve: Microsoft.TestPlatform.Extensions.BlameDataCollector: Resolving assembly.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.801, 51906588420893, datacollector.dll, AssemblyResolver.OnResolve: Microsoft.TestPlatform.Extensions.BlameDataCollector: Searching in: 'C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions'.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.833, 51906588742766, datacollector.dll, AssemblyResolver.OnResolve: Microsoft.TestPlatform.Extensions.BlameDataCollector: Loading assembly 'C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll'.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.835, 51906588762858, datacollector.dll, AssemblyResolver.OnResolve: Resolved assembly: Microsoft.TestPlatform.Extensions.BlameDataCollector, from path: C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.840, 51906588811056, datacollector.dll, MetadataReaderExtensionsHelper: Discovering extensions inside assembly 'Microsoft.TestPlatform.Extensions.BlameDataCollector, Version=15.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' file path 'C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll'
+TpTrace Error: 0 : 18028, 1, 2025/10/31, 20:24:51.855, 51906588965180, datacollector.dll, The type "Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector" defined in "Microsoft.TestPlatform.Extensions.BlameDataCollector.dll" does not have ExtensionUri attribute.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.860, 51906589009451, datacollector.dll, GetTestExtensionFromType: Register extension with identifier data 'datacollector://microsoft/TestPlatform/Extensions/Blame/v1' and type 'Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector, Microsoft.TestPlatform.Extensions.BlameDataCollector, Version=15.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' inside file 'C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll'
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.860, 51906589014863, datacollector.dll, AssemblyResolver.OnResolve: Microsoft.TestPlatform.Extensions.EventLogCollector: Resolving assembly.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.861, 51906589018494, datacollector.dll, AssemblyResolver.OnResolve: Microsoft.TestPlatform.Extensions.EventLogCollector: Searching in: 'C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions'.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.862, 51906589035823, datacollector.dll, AssemblyResolver.OnResolve: Microsoft.TestPlatform.Extensions.EventLogCollector: Loading assembly 'C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll'.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.864, 51906589054767, datacollector.dll, AssemblyResolver.OnResolve: Resolved assembly: Microsoft.TestPlatform.Extensions.EventLogCollector, from path: C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.865, 51906589059006, datacollector.dll, MetadataReaderExtensionsHelper: Discovering extensions inside assembly 'Microsoft.TestPlatform.Extensions.EventLogCollector, Version=15.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' file path 'C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll'
+TpTrace Error: 0 : 18028, 1, 2025/10/31, 20:24:51.873, 51906589143184, datacollector.dll, The type "Microsoft.TestPlatform.Extensions.EventLogCollector.EventLogDataCollector" defined in "Microsoft.TestPlatform.Extensions.EventLogCollector.dll" does not have ExtensionUri attribute.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.876, 51906589173343, datacollector.dll, GetTestExtensionFromType: Register extension with identifier data 'datacollector://microsoft/EventLog/2.0' and type 'Microsoft.TestPlatform.Extensions.EventLogCollector.EventLogDataCollector, Microsoft.TestPlatform.Extensions.EventLogCollector, Version=15.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' inside file 'C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll'
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.878, 51906589186692, datacollector.dll, TestPluginCache: Discovered the extensions using extension path 'C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll,C:\Program Files (x86)\dotnet\sdk\7.0.100\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll'.
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.878, 51906589190139, datacollector.dll, TestPluginCache: Discoverers are ''.
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.878, 51906589192605, datacollector.dll, TestPluginCache: Executors are ''.
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.878, 51906589194746, datacollector.dll, TestPluginCache: Executors2 are ''.
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.879, 51906589196961, datacollector.dll, TestPluginCache: Setting providers are ''.
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.879, 51906589198977, datacollector.dll, TestPluginCache: Loggers are ''.
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.879, 51906589200934, datacollector.dll, TestPluginCache: TestHosts are ''.
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.879, 51906589204567, datacollector.dll, TestPluginCache: DataCollectors are 'datacollector://microsoft/TestPlatform/Extensions/Blame/v1,datacollector://microsoft/EventLog/2.0'.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.885, 51906589257414, datacollector.dll, TestPluginManager.CreateTestExtension: Attempting to load test extension: Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:51.905, 51906589464445, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.SessionStart: Invoking callbacks was skipped because there are no subscribers.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.907, 51906589480548, datacollector.dll, Listening on Endpoint : 127.0.0.1:52247
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:51.951, 51906589919726, datacollector.dll, DataCollectionRequestHandler.ProcessRequests : DataCollection started.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:52.009, 51906590496684, datacollector.dll, DataCollectionRequestHandler.ProcessRequests: Datacollector received message: (DataCollection.TestHostLaunched) -> {"MessageType":"DataCollection.TestHostLaunched","Payload":{"ProcessId":10912}}
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:52.013, 51906590539259, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestHostLaunched: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:53.898, 51906609391837, datacollector.dll, SocketCommunicationManager.WaitForClientConnection took: 1937 ms, with 90000 ms timeout, and finished with True.
+TpTrace Information: 0 : 18028, 6, 2025/10/31, 20:24:53.899, 51906609399488, datacollector.dll, Using the buffer size of 16384 bytes
+TpTrace Information: 0 : 18028, 6, 2025/10/31, 20:24:53.899, 51906609401784, datacollector.dll, Accepted Client request and set the flag
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.408, 51906644487156, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.535, 51906645762996, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.536, 51906645772797, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 1 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.537, 51906645780780, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a1 - 6242fe79-08d4-31ef-f6cb-77e39e84abb9' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.693, 51906647344578, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.705, 51906647456702, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.706, 51906647466821, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 1 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.719, 51906647600101, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a1 - 6242fe79-08d4-31ef-f6cb-77e39e84abb9' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.755, 51906647965173, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.758, 51906647986219, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.758, 51906647989555, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.758, 51906647995430, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a2 - 15116c90-a8f5-ac00-2534-4fade6216cfb' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.764, 51906648047551, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.766, 51906648066663, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.766, 51906648069486, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.766, 51906648074603, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a2 - 15116c90-a8f5-ac00-2534-4fade6216cfb' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.770, 51906648106620, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.772, 51906648132650, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.772, 51906648135797, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.773, 51906648140402, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a3 - 2731aa62-e833-a550-715d-50b1b662ccaf' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.776, 51906648168859, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.778, 51906648191792, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.778, 51906648195083, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.779, 51906648200767, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a3 - 2731aa62-e833-a550-715d-50b1b662ccaf' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.781, 51906648223981, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.783, 51906648240255, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.783, 51906648242979, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.784, 51906648246944, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a4 - 77f9f0f1-3353-49b7-9a38-5547c4c09ae6' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.789, 51906648297751, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.790, 51906648314802, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.791, 51906648317301, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.791, 51906648321325, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a4 - 77f9f0f1-3353-49b7-9a38-5547c4c09ae6' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.793, 51906648342753, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.795, 51906648363759, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.796, 51906648367562, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.796, 51906648372245, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a5 - 1e94c248-0c73-8517-1c6a-f1e33e6de98c' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.799, 51906648402389, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.801, 51906648423091, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.802, 51906648426469, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.802, 51906648430996, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a5 - 1e94c248-0c73-8517-1c6a-f1e33e6de98c' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.804, 51906648454760, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.806, 51906648472362, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.806, 51906648475570, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.807, 51906648479834, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a6 - 55e68bec-ef20-9dec-f48b-41bc3e916b5b' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.810, 51906648509428, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.812, 51906648529972, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.812, 51906648532906, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.813, 51906648538174, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a6 - 55e68bec-ef20-9dec-f48b-41bc3e916b5b' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.816, 51906648575084, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.819, 51906648596709, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.819, 51906648599680, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.820, 51906648606534, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a7 - faa10ee9-faf9-2a61-cae9-36c28e470c71' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.823, 51906648641026, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.825, 51906648662102, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.825, 51906648665321, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.826, 51906648669946, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a7 - faa10ee9-faf9-2a61-cae9-36c28e470c71' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.829, 51906648697380, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.831, 51906648716609, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.831, 51906648719655, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.831, 51906648723726, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a8 - e4f9fb24-c3ca-ac2c-9e85-d10b78e672c7' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.834, 51906648749477, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.836, 51906648768043, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.836, 51906648771069, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.836, 51906648775378, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a8 - e4f9fb24-c3ca-ac2c-9e85-d10b78e672c7' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.839, 51906648796410, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.841, 51906648817645, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.841, 51906648820960, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.842, 51906648826309, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a9 - cd088420-5400-27c1-5b0b-909b09f543c8' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.845, 51906648857832, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.847, 51906648876945, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.847, 51906648879592, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.847, 51906648883768, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a9 - cd088420-5400-27c1-5b0b-909b09f543c8' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.892, 51906649332906, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.894, 51906649355495, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.895, 51906649358922, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.895, 51906649363541, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a10 - 94c00cc2-c2f8-ce4d-ca6f-15198a937c71' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.899, 51906649400858, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.901, 51906649423503, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.902, 51906649426738, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.902, 51906649431688, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a10 - 94c00cc2-c2f8-ce4d-ca6f-15198a937c71' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.905, 51906649463233, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.910, 51906649508967, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.910, 51906649512536, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.911, 51906649517295, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a11 - f7db22b3-ff60-c092-5cdc-78ea8620bd10' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.915, 51906649556747, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.916, 51906649573522, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.916, 51906649575834, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.917, 51906649579996, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a11 - f7db22b3-ff60-c092-5cdc-78ea8620bd10' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.919, 51906649601920, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.921, 51906649620724, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.921, 51906649623806, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.922, 51906649628202, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a12 - bd99051c-574c-9365-9200-510b6eae9d75' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.925, 51906649657778, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.926, 51906649674529, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.927, 51906649677275, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.927, 51906649681498, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a12 - bd99051c-574c-9365-9200-510b6eae9d75' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.929, 51906649703539, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.931, 51906649722476, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.931, 51906649725666, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.932, 51906649730185, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a13 - a880ea7c-2802-9947-0b97-658c18df31ed' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.936, 51906649767184, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.938, 51906649787036, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.938, 51906649790154, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.938, 51906649794569, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a13 - a880ea7c-2802-9947-0b97-658c18df31ed' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.941, 51906649817350, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.942, 51906649833811, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.943, 51906649836421, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.943, 51906649840236, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a14 - 1e099d7e-18aa-4cd1-2980-369a82a0b487' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.946, 51906649869832, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.948, 51906649889626, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.948, 51906649892899, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.952, 51906649927541, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a14 - 1e099d7e-18aa-4cd1-2980-369a82a0b487' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.952, 51906649932310, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.956, 51906649972441, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.957, 51906649977215, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.957, 51906649982642, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a15 - 12c48d4a-dc09-ca71-9edb-1ec9a35246b3' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.962, 51906650026703, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.963, 51906650043448, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.964, 51906650046189, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.965, 51906650055924, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a15 - 12c48d4a-dc09-ca71-9edb-1ec9a35246b3' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.967, 51906650077290, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.968, 51906650095368, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.969, 51906650098891, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.969, 51906650103728, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a16 - 740429db-f765-2ea9-8584-ce28acb4c241' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.972, 51906650132670, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.974, 51906650150088, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.974, 51906650152857, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.975, 51906650157561, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a16 - 740429db-f765-2ea9-8584-ce28acb4c241' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.977, 51906650179094, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.979, 51906650196968, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.979, 51906650200083, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.979, 51906650204613, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a17 - ab843ddb-114f-06d6-03a9-b28bfff96484' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.982, 51906650235134, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.984, 51906650255456, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.985, 51906650258983, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.985, 51906650263946, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a17 - ab843ddb-114f-06d6-03a9-b28bfff96484' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.988, 51906650291837, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.990, 51906650311251, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.990, 51906650314521, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.991, 51906650319304, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a18 - 1b095f66-1b37-d3d8-8854-bd6abd375e1c' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.994, 51906650355036, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.996, 51906650374653, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:57.997, 51906650378005, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:57.997, 51906650382647, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a18 - 1b095f66-1b37-d3d8-8854-bd6abd375e1c' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.012, 51906650532182, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.014, 51906650550910, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.014, 51906650554240, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.015, 51906650558670, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a19 - 25517516-86f8-c0ff-b6af-598eba6e21a5' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.020, 51906650610103, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.022, 51906650627551, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.022, 51906650630225, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.022, 51906650634711, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a19 - 25517516-86f8-c0ff-b6af-598eba6e21a5' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.025, 51906650660793, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.027, 51906650678639, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.027, 51906650682573, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.028, 51906650686757, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a20 - 7430363b-1407-0a6b-53ab-e4af07383ae8' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.032, 51906650729101, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.035, 51906650765109, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.036, 51906650768864, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.036, 51906650774079, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a20 - 7430363b-1407-0a6b-53ab-e4af07383ae8' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.039, 51906650800346, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.042, 51906650828603, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.042, 51906650834047, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.043, 51906650839699, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a21 - 2d8ecfe1-4c4f-a825-da55-e888c90a17ca' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.046, 51906650875491, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.049, 51906650901650, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.049, 51906650905734, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.050, 51906650914808, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a21 - 2d8ecfe1-4c4f-a825-da55-e888c90a17ca' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.053, 51906650937030, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.055, 51906650957995, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.055, 51906650960772, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.056, 51906650972179, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a22 - 261529e6-e0c3-e440-1165-78ecfce3370e' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.060, 51906651008801, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.061, 51906651025077, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.062, 51906651027792, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.062, 51906651031988, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a22 - 261529e6-e0c3-e440-1165-78ecfce3370e' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.064, 51906651051641, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.066, 51906651068275, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.066, 51906651071288, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.066, 51906651075711, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a23 - 8c62bdd9-686e-3b49-35aa-56965937d3c1' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.072, 51906651130532, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.076, 51906651166483, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.076, 51906651170498, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.077, 51906651179660, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a23 - 8c62bdd9-686e-3b49-35aa-56965937d3c1' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.080, 51906651211927, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.082, 51906651229528, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.082, 51906651232463, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.083, 51906651238199, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a24 - b2d7a584-2e5f-4894-def7-0018c92ed851' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.086, 51906651267183, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.099, 51906651399979, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.099, 51906651403312, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.100, 51906651407253, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a24 - b2d7a584-2e5f-4894-def7-0018c92ed851' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.102, 51906651430606, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.103, 51906651444697, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.104, 51906651446843, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.104, 51906651450011, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a25 - 9891d48a-610d-7fa2-e27b-233fa5d9947d' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.106, 51906651474880, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.108, 51906651493840, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.109, 51906651497570, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.109, 51906651502371, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a25 - 9891d48a-610d-7fa2-e27b-233fa5d9947d' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.111, 51906651522920, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.113, 51906651538463, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.113, 51906651541075, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.113, 51906651545335, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a26 - 95ef46ae-aded-eb89-d17d-bd1d8c59650d' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.117, 51906651585255, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.119, 51906651602149, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.119, 51906651605139, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.120, 51906651609659, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a26 - 95ef46ae-aded-eb89-d17d-bd1d8c59650d' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.122, 51906651633229, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.124, 51906651648462, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.124, 51906651651202, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.124, 51906651655034, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a27 - a33a0839-0aff-74c4-9d9e-3fb9a8d87e4f' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.128, 51906651687093, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.129, 51906651702546, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.129, 51906651705202, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.130, 51906651709397, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a27 - a33a0839-0aff-74c4-9d9e-3fb9a8d87e4f' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.136, 51906651765953, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.137, 51906651782496, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.137, 51906651785008, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.138, 51906651790215, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a28 - 69a5ba78-422b-c7ce-9762-ffa5e1cb8357' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.141, 51906651821884, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.143, 51906651838772, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.143, 51906651841480, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.143, 51906651845666, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a28 - 69a5ba78-422b-c7ce-9762-ffa5e1cb8357' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.146, 51906651867037, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.147, 51906651882616, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.147, 51906651884994, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.148, 51906651889215, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a29 - 3b749bd7-b54e-fe76-7b3e-53f0ac72dbbb' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.153, 51906651940058, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.156, 51906651969131, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.156, 51906651973574, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.157, 51906651981457, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a29 - 3b749bd7-b54e-fe76-7b3e-53f0ac72dbbb' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.160, 51906652009148, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.165, 51906652063003, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.166, 51906652066825, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.166, 51906652070988, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a30 - 3f4b0fc5-0f5b-d70c-292f-50ad9d195ecf' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.172, 51906652129828, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.173, 51906652144941, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.174, 51906652147851, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.174, 51906652153995, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a30 - 3f4b0fc5-0f5b-d70c-292f-50ad9d195ecf' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.178, 51906652191618, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.180, 51906652207554, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.180, 51906652210203, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.180, 51906652213743, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a31 - d7de215c-a4c0-318c-806b-9e744ce7df00' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.184, 51906652246132, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.185, 51906652260410, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.185, 51906652262308, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.186, 51906652266765, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a31 - d7de215c-a4c0-318c-806b-9e744ce7df00' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.188, 51906652287256, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.189, 51906652302920, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.189, 51906652305481, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.190, 51906652309338, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a32 - ff7dd739-a5b9-c723-22a8-aea1170cc622' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.193, 51906652341866, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.195, 51906652356522, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.195, 51906652359469, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.195, 51906652363073, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a32 - ff7dd739-a5b9-c723-22a8-aea1170cc622' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.197, 51906652383697, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.199, 51906652398620, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.199, 51906652400895, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.199, 51906652404227, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a33 - ba399b83-4480-e3c3-646d-2d9ea1ba6c3d' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.202, 51906652433534, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.204, 51906652454522, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.205, 51906652460391, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.206, 51906652466133, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a33 - ba399b83-4480-e3c3-646d-2d9ea1ba6c3d' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.208, 51906652487075, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.209, 51906652501260, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.209, 51906652503585, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.210, 51906652507212, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a34 - f74490ee-bc64-cc23-6275-ceb5051d725d' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.212, 51906652533621, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.214, 51906652551321, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.214, 51906652554170, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.215, 51906652558913, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a34 - f74490ee-bc64-cc23-6275-ceb5051d725d' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.219, 51906652596650, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.224, 51906652646386, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.224, 51906652650546, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.225, 51906652658524, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a35 - 93afe6b5-01eb-2639-63f4-884e7dea1788' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.233, 51906652737166, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.235, 51906652761875, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.236, 51906652765992, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.237, 51906652775935, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a35 - 93afe6b5-01eb-2639-63f4-884e7dea1788' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.239, 51906652802658, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.243, 51906652836219, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.243, 51906652840689, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.243, 51906652844615, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a36 - 74bc02bd-16e0-db6f-c025-2abef639481f' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.247, 51906652880573, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.248, 51906652895536, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.249, 51906652898364, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.249, 51906652901794, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a36 - 74bc02bd-16e0-db6f-c025-2abef639481f' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.262, 51906653029555, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.263, 51906653045658, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.264, 51906653048839, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.264, 51906653052911, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a37 - 2400f0fa-a7b1-fcd4-9259-bfb22b2b006e' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.270, 51906653115775, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.272, 51906653132182, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.272, 51906653134928, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.273, 51906653140441, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a37 - 2400f0fa-a7b1-fcd4-9259-bfb22b2b006e' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.276, 51906653167078, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.277, 51906653184679, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.278, 51906653187650, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.278, 51906653191609, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a38 - 6576df61-f92a-2f18-51fb-8c7081028353' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.281, 51906653219664, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.282, 51906653234742, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.283, 51906653238346, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.283, 51906653242415, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a38 - 6576df61-f92a-2f18-51fb-8c7081028353' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.285, 51906653262901, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.287, 51906653277232, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.287, 51906653279632, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.287, 51906653283270, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a39 - c5c0795d-7676-f99a-7537-05fed9e6ca98' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.290, 51906653315076, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.293, 51906653342467, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.293, 51906653345589, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.294, 51906653351455, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a39 - c5c0795d-7676-f99a-7537-05fed9e6ca98' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.296, 51906653373941, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.298, 51906653389033, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.298, 51906653392092, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.299, 51906653396754, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a40 - a8f9aebb-4036-42ff-b20f-b9f57273576f' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.301, 51906653423189, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.303, 51906653442818, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.303, 51906653445245, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.304, 51906653449139, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a40 - a8f9aebb-4036-42ff-b20f-b9f57273576f' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.306, 51906653469509, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.308, 51906653490493, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.308, 51906653493909, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.309, 51906653497636, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a41 - be72a150-a794-5efd-9d1a-ec7d559c6dc2' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.311, 51906653524037, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.313, 51906653539642, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.313, 51906653542457, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.314, 51906653546498, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a41 - be72a150-a794-5efd-9d1a-ec7d559c6dc2' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.316, 51906653568096, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.317, 51906653583290, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.317, 51906653585720, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.318, 51906653589261, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a42 - 9324b1e6-fe74-219d-515c-e99b08a00e54' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.322, 51906653628887, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.324, 51906653655314, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.325, 51906653660640, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.326, 51906653667088, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a42 - 9324b1e6-fe74-219d-515c-e99b08a00e54' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.328, 51906653690346, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.330, 51906653710338, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.330, 51906653713788, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.331, 51906653718001, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a43 - 6d917a81-9595-ed8c-1c03-b1f6e50be133' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.334, 51906653746654, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.335, 51906653762833, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.335, 51906653765601, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.336, 51906653769747, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a43 - 6d917a81-9595-ed8c-1c03-b1f6e50be133' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.339, 51906653804448, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.341, 51906653823330, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.342, 51906653826934, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.342, 51906653831297, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a44 - bccba630-d212-d017-2541-896d999f7865' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.345, 51906653864053, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.347, 51906653879055, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.347, 51906653881860, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.348, 51906653886606, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a44 - bccba630-d212-d017-2541-896d999f7865' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.350, 51906653906968, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.351, 51906653921344, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.351, 51906653924842, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.352, 51906653929389, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a45 - a9caaf5a-46ff-85ab-ac4b-fed59b5d5e9a' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.355, 51906653964871, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.357, 51906653980625, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.357, 51906653983498, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.358, 51906653989006, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a45 - a9caaf5a-46ff-85ab-ac4b-fed59b5d5e9a' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.365, 51906654056636, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.366, 51906654071626, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.366, 51906654074302, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.367, 51906654078238, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a46 - 2d19e713-bb89-c3a5-5576-4478a2ad760f' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.371, 51906654117925, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.372, 51906654134360, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.373, 51906654137344, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.383, 51906654242754, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a46 - 2d19e713-bb89-c3a5-5576-4478a2ad760f' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.384, 51906654246496, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.385, 51906654260783, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.386, 51906654266339, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.386, 51906654270027, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a47 - 553f3745-4dad-f298-c599-1ca07333655c' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.472, 51906655131378, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.474, 51906655147259, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.474, 51906655149630, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.474, 51906655153310, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a47 - 553f3745-4dad-f298-c599-1ca07333655c' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.476, 51906655174430, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.478, 51906655190024, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.478, 51906655192321, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.479, 51906655196079, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a48 - fcade881-1e23-5aa5-79eb-3338d5b3b701' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.483, 51906655243130, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.485, 51906655258894, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.485, 51906655261297, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.485, 51906655265475, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a48 - fcade881-1e23-5aa5-79eb-3338d5b3b701' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.487, 51906655285609, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.490, 51906655314310, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.491, 51906655317157, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.491, 51906655320546, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a49 - e86f5dfb-df55-7f07-c432-a6a345e28a22' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.497, 51906655380280, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.499, 51906655398200, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.499, 51906655401090, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.499, 51906655405651, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a49 - e86f5dfb-df55-7f07-c432-a6a345e28a22' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.502, 51906655427745, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.503, 51906655444191, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.504, 51906655446705, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.504, 51906655450572, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a50 - 1c3e5c3a-aa33-d733-cd56-a10d16532ac4' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.508, 51906655487401, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.509, 51906655504358, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.510, 51906655507022, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.510, 51906655510809, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a50 - 1c3e5c3a-aa33-d733-cd56-a10d16532ac4' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.512, 51906655533760, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.514, 51906655549549, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.514, 51906655552275, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.515, 51906655557860, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a51 - 7b87b7e3-cc20-7084-e853-f98c16d45aa8' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.520, 51906655613539, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.523, 51906655643941, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.524, 51906655647481, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.524, 51906655653725, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a51 - 7b87b7e3-cc20-7084-e853-f98c16d45aa8' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.527, 51906655680213, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.530, 51906655712081, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.531, 51906655717305, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.531, 51906655721871, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a52 - db998345-9863-823d-0dd7-6713c7875aa6' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.534, 51906655751943, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.536, 51906655769841, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.536, 51906655772981, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.537, 51906655777424, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a52 - db998345-9863-823d-0dd7-6713c7875aa6' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.539, 51906655802415, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.541, 51906655818172, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.541, 51906655821001, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.541, 51906655825132, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a53 - e33e05d8-04fc-9060-042d-88715b47ed00' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.544, 51906655852636, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.546, 51906655868949, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.546, 51906655871844, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.547, 51906655877533, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a53 - e33e05d8-04fc-9060-042d-88715b47ed00' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.550, 51906655906436, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.551, 51906655923491, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.552, 51906655926540, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.552, 51906655931197, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a54 - c1f3b746-b5db-467d-e44a-31b553dd0d39' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.556, 51906655972331, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.558, 51906655993646, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.559, 51906655996655, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.559, 51906656001353, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a54 - c1f3b746-b5db-467d-e44a-31b553dd0d39' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.568, 51906656092474, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.570, 51906656112650, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.570, 51906656115629, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.572, 51906656128238, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a55 - 103bbb7c-1423-2cf6-3f03-c2c2d8a4fda7' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.576, 51906656174019, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.578, 51906656194971, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.579, 51906656198044, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.579, 51906656203386, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a55 - 103bbb7c-1423-2cf6-3f03-c2c2d8a4fda7' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.582, 51906656232600, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.584, 51906656248665, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.584, 51906656251706, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.585, 51906656255965, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a56 - 633f22b7-27c0-eb8b-4b6a-2b4dbc04d387' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.593, 51906656340759, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.595, 51906656356251, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.595, 51906656358755, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.595, 51906656363031, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a56 - 633f22b7-27c0-eb8b-4b6a-2b4dbc04d387' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.597, 51906656383533, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.599, 51906656399749, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.599, 51906656402424, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.600, 51906656406088, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a57 - 3322f493-439e-27f6-7fa1-5bc9e181dccf' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.602, 51906656435666, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.604, 51906656451856, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.604, 51906656454869, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.605, 51906656459513, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a57 - 3322f493-439e-27f6-7fa1-5bc9e181dccf' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.607, 51906656485462, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.609, 51906656504315, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.610, 51906656507197, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.610, 51906656511427, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a58 - 73d38e50-8cc0-721b-8ea6-9275400c576d' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.614, 51906656547775, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.617, 51906656582983, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.618, 51906656586756, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.618, 51906656591853, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a58 - 73d38e50-8cc0-721b-8ea6-9275400c576d' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.621, 51906656620791, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.623, 51906656638849, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.623, 51906656641445, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.623, 51906656645595, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a59 - 8f615b0f-7cf0-b997-c413-0051a6678e9b' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.627, 51906656678333, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.630, 51906656710760, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.630, 51906656714459, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 1 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.631, 51906656720026, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a59 - 8f615b0f-7cf0-b997-c413-0051a6678e9b' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.634, 51906656751384, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.637, 51906656778658, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.637, 51906656783643, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 1 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.638, 51906656788179, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a60 - 9e3fcf93-8286-a3e0-97fe-f36b0988169d' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.642, 51906656829193, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.644, 51906656849225, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.644, 51906656852752, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.645, 51906656857778, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a60 - 9e3fcf93-8286-a3e0-97fe-f36b0988169d' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.648, 51906656895298, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.651, 51906656923539, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.652, 51906656929252, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.653, 51906656937631, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a61 - 0a5185e2-4a50-e770-f8b1-52a40519228a' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.659, 51906657001242, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.662, 51906657027940, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.662, 51906657031911, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.663, 51906657036275, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a61 - 0a5185e2-4a50-e770-f8b1-52a40519228a' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.665, 51906657056846, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.666, 51906657073262, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.667, 51906657076446, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.667, 51906657080555, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a62 - 14626103-8fed-dade-15e2-148e96c4ca69' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.670, 51906657111800, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.672, 51906657129789, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.672, 51906657132425, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.673, 51906657136048, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a62 - 14626103-8fed-dade-15e2-148e96c4ca69' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.675, 51906657159736, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.677, 51906657177798, datacollector.dll, BlameCollector.EventsTestCaseStart: Test Case Start
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.677, 51906657180831, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseStart: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.677, 51906657185304, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a63 - e5ca4506-b7ba-a910-f802-cef4fa580ec4' started.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.682, 51906657232548, datacollector.dll, DataCollectionTestCaseEventHandler: Test case completing.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.684, 51906657247877, datacollector.dll, BlameCollector.EventsTestCaseEnd: Test Case End
+TpTrace Verbose: 0 : 18028, 8, 2025/10/31, 20:24:58.684, 51906657250644, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.TestCaseEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.684, 51906657254865, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'a63 - e5ca4506-b7ba-a910-f802-cef4fa580ec4' completed
+TpTrace Information: 0 : 18028, 8, 2025/10/31, 20:24:58.877, 51906659177976, datacollector.dll, DataCollectionTestCaseEventHandler: Test session ended
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:59.256, 51906662971986, datacollector.dll, DataCollectionRequestHandler.ProcessRequests: Datacollector received message: (DataCollection.AfterTestRunEnd) -> {"MessageType":"DataCollection.AfterTestRunEnd","Payload":false}
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:59.259, 51906663000663, datacollector.dll, Blame Collector: Session End
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:59.259, 51906663003378, datacollector.dll, BlameCollector.CollectDumpAndAbortTesthost: Custom path to dump directory was provided via VSTEST_DUMP_PATH. Skipping attachment upload, the caller is responsible for collecting and uploading the dumps themselves.
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:59.260, 51906663006225, datacollector.dll, MulticastDelegateUtilities.SafeInvoke: DataCollectionEvents.SessionEnd: Invoking callback 1/1 for Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector., took 0 ms.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:59.262, 51906663029910, datacollector.dll, DataCollectionManager.CleanupPlugins: CleanupPlugins called
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:59.262, 51906663032686, datacollector.dll, DataCollectionManager.CleanupPlugins: Cleaning up 1 plugins
+TpTrace Verbose: 0 : 18028, 1, 2025/10/31, 20:24:59.263, 51906663038728, datacollector.dll, dataCollectorInfo.DisposeDataCollector: calling Dispose() on Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:59.263, 51906663041375, datacollector.dll, DataCollectionManager.CleanupPlugins: CleanupPlugins finished
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:59.281, 51906663216145, datacollector.dll, DataCollectionRequestHandler.ProcessRequests : Session End message received from server. Closing the connection.
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:59.281, 51906663223509, datacollector.dll, Closing the connection !
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:59.281, 51906663225769, datacollector.dll, DataCollectionRequestHandler.ProcessRequests : DataCollection completed
+TpTrace Information: 0 : 18028, 1, 2025/10/31, 20:24:59.282, 51906663229733, datacollector.dll, Program.Main: exiting datacollector process.
