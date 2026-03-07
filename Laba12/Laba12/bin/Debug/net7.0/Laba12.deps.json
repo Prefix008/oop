@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "Laba12/1.0.0": {
+        "dependencies": {
+          "ClassLibrary10": "1.0.0"
+        },
+        "runtime": {
+          "Laba12.dll": {}
+        }
+      },
+      "ClassLibrary10/1.0.0": {
+        "runtime": {
+          "ClassLibrary10.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Laba12/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ClassLibrary10/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
